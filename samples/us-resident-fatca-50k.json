@@ -1,0 +1,70 @@
+{
+  "id": "us-resident-fatca-50k",
+  "label": "US Resident w/ Foreign Accounts ($50K FATCA)",
+  "badge": "US TIER · FBAR + 8938",
+  "description": "Living in US (Single $50K/$75K FATCA tier). Includes direct foreign private stock (Form 8938 YES / FBAR NO) and triggers both FBAR and Form 8938 filings.",
+  "profile": {
+    "taxYear": 2026,
+    "taxpayerLabel": "US Resident / Green Card Holder — Seattle, WA (Single)",
+    "filingStatus": "single",
+    "residencyStatus": "us",
+    "foreignEarnedIncomeUsd": 0,
+    "usSourceIncomeUsd": 195000,
+    "foreignPassiveIncomeUsd": 6400,
+    "foreignTaxPaidGeneralUsd": 0,
+    "foreignTaxPaidPassiveUsd": 960,
+    "priorYearFtcCarryoverGeneralUsd": 0,
+    "qualifyingChildrenCount": 0,
+    "actualHousingExpensesUsd": 0,
+    "housingCityCode": "STANDARD",
+    "qualifiesBonaFideResidence": false,
+    "previouslyClaimedFeie": false
+  },
+  "accounts": [
+    {
+      "id": "us-1",
+      "institutionName": "TD Canada Trust Checking",
+      "country": "Canada",
+      "accountNumberMasked": "****5502",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "CAD",
+      "peakBalanceLocal": 34512,
+      "yearEndBalanceLocal": 25884
+    },
+    {
+      "id": "us-2",
+      "institutionName": "Deutsche Bank Berlin Savings",
+      "country": "Germany",
+      "accountNumberMasked": "****3319",
+      "accountType": "bank",
+      "ownershipType": "joint",
+      "currency": "EUR",
+      "peakBalanceLocal": 22103,
+      "yearEndBalanceLocal": 17298
+    },
+    {
+      "id": "us-3",
+      "institutionName": "SMBC Tokyo Family Account",
+      "country": "Japan",
+      "accountNumberMasked": "****7790",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "JPY",
+      "peakBalanceLocal": 2436600,
+      "yearEndBalanceLocal": 1414800
+    },
+    {
+      "id": "us-4",
+      "institutionName": "Berlin GmbH Direct Private Equity Shares (No Brokerage)",
+      "country": "Germany",
+      "accountNumberMasked": "CERT-042",
+      "accountType": "direct_foreign_stock",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 19220,
+      "yearEndBalanceLocal": 19220
+    }
+  ],
+  "trips": []
+}

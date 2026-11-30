@@ -1,0 +1,106 @@
+{
+  "id": "london-europe-expat",
+  "label": "London / Europe Expat (FTC Wins)",
+  "badge": "DEFAULT · $164.8K FBAR",
+  "description": "5 GBP/EUR/CHF accounts totaling $164,820 peak (FBAR YES, 8938 Abroad NO), 4 US trips leaving 336 full foreign days, high-tax UK PAYE where Form 1116 FTC beats FEIE by $4,500+.",
+  "profile": {
+    "taxYear": 2026,
+    "taxpayerLabel": "US Expat — London, UK (Single)",
+    "filingStatus": "single",
+    "residencyStatus": "abroad",
+    "foreignEarnedIncomeUsd": 165000,
+    "usSourceIncomeUsd": 120000,
+    "foreignPassiveIncomeUsd": 5000,
+    "foreignTaxPaidGeneralUsd": 62500,
+    "foreignTaxPaidPassiveUsd": 750,
+    "priorYearFtcCarryoverGeneralUsd": 0,
+    "qualifyingChildrenCount": 0,
+    "actualHousingExpensesUsd": 52000,
+    "housingCityCode": "LONDON",
+    "qualifiesBonaFideResidence": false,
+    "previouslyClaimedFeie": false
+  },
+  "accounts": [
+    {
+      "id": "uk-1",
+      "institutionName": "Barclays UK Premier Current",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****4821",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "GBP",
+      "peakBalanceLocal": 39900,
+      "yearEndBalanceLocal": 28728
+    },
+    {
+      "id": "uk-2",
+      "institutionName": "Hargreaves Lansdown Stocks & Shares ISA",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****9104",
+      "accountType": "securities",
+      "ownershipType": "joint",
+      "currency": "GBP",
+      "peakBalanceLocal": 34713,
+      "yearEndBalanceLocal": 31920
+    },
+    {
+      "id": "uk-3",
+      "institutionName": "Aviva UK Workplace Pension (SIPP)",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****6318",
+      "accountType": "pension",
+      "ownershipType": "sole",
+      "currency": "GBP",
+      "peakBalanceLocal": 25536,
+      "yearEndBalanceLocal": 24738
+    },
+    {
+      "id": "eu-4",
+      "institutionName": "Wise Europe EUR Multi-Currency",
+      "country": "Belgium",
+      "accountNumberMasked": "****2755",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 23544.5,
+      "yearEndBalanceLocal": 15376
+    },
+    {
+      "id": "ch-5",
+      "institutionName": "UBS Switzerland Savings Account",
+      "country": "Switzerland",
+      "accountNumberMasked": "****7049",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "CHF",
+      "peakBalanceLocal": 13397.28,
+      "yearEndBalanceLocal": 11752
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip-1",
+      "label": "Spring NYC Client Summit",
+      "departureToUsDate": "2026-03-10",
+      "returnAbroadDate": "2026-03-16"
+    },
+    {
+      "id": "trip-2",
+      "label": "July Family Visit (Boston)",
+      "departureToUsDate": "2026-07-02",
+      "returnAbroadDate": "2026-07-10"
+    },
+    {
+      "id": "trip-3",
+      "label": "October Board Offsite (San Francisco)",
+      "departureToUsDate": "2026-10-05",
+      "returnAbroadDate": "2026-10-09"
+    },
+    {
+      "id": "trip-4",
+      "label": "Thanksgiving Week (Chicago)",
+      "departureToUsDate": "2026-11-22",
+      "returnAbroadDate": "2026-11-29"
+    }
+  ]
+}

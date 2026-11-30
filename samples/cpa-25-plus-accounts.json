@@ -1,0 +1,325 @@
+{
+  "id": "cpa-25-plus-accounts",
+  "label": "Cross-Border CPA 25+ Account Client",
+  "badge": "26 ACCTS · BOX 14a",
+  "description": "MFJ Living Abroad with 26 foreign financial accounts across 8 currencies, corporate signature-authority accounts (FBAR YES / 8938 NO), triggering FinCEN Box 14a & Form 8938 MFJ.",
+  "profile": {
+    "taxYear": 2026,
+    "taxpayerLabel": "Executive Household — Zurich / London (MFJ)",
+    "filingStatus": "mfj",
+    "residencyStatus": "abroad",
+    "foreignEarnedIncomeUsd": 310000,
+    "usSourceIncomeUsd": 45000,
+    "foreignPassiveIncomeUsd": 18500,
+    "foreignTaxPaidGeneralUsd": 96000,
+    "foreignTaxPaidPassiveUsd": 2775,
+    "priorYearFtcCarryoverGeneralUsd": 4200,
+    "qualifyingChildrenCount": 2,
+    "actualHousingExpensesUsd": 68000,
+    "housingCityCode": "ZURICH",
+    "qualifiesBonaFideResidence": true,
+    "previouslyClaimedFeie": false
+  },
+  "accounts": [
+    {
+      "id": "cpa-1",
+      "institutionName": "UBS Switzerland AG (Private Bank)",
+      "country": "Switzerland",
+      "accountNumberMasked": "****8812",
+      "accountType": "bank",
+      "ownershipType": "joint",
+      "currency": "CHF",
+      "peakBalanceLocal": 112000,
+      "yearEndBalanceLocal": 94000
+    },
+    {
+      "id": "cpa-2",
+      "institutionName": "HSBC UK Private Wealth",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****4109",
+      "accountType": "securities",
+      "ownershipType": "joint",
+      "currency": "GBP",
+      "peakBalanceLocal": 88500,
+      "yearEndBalanceLocal": 79200
+    },
+    {
+      "id": "cpa-3",
+      "institutionName": "Deutsche Bank Corporate Operating (CFO Signer)",
+      "country": "Germany",
+      "accountNumberMasked": "****9920",
+      "accountType": "bank",
+      "ownershipType": "signature_only",
+      "currency": "EUR",
+      "peakBalanceLocal": 145000,
+      "yearEndBalanceLocal": 118000
+    },
+    {
+      "id": "cpa-4",
+      "institutionName": "DBS Bank Singapore (Treasury Signer)",
+      "country": "Singapore",
+      "accountNumberMasked": "****5531",
+      "accountType": "bank",
+      "ownershipType": "signature_only",
+      "currency": "SGD",
+      "peakBalanceLocal": 68000,
+      "yearEndBalanceLocal": 52000
+    },
+    {
+      "id": "cpa-5",
+      "institutionName": "BNP Paribas Personal Checking",
+      "country": "France",
+      "accountNumberMasked": "****2014",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 28400,
+      "yearEndBalanceLocal": 19600
+    },
+    {
+      "id": "cpa-6",
+      "institutionName": "Zurich Pillar 2 Pension Vested",
+      "country": "Switzerland",
+      "accountNumberMasked": "****7741",
+      "accountType": "pension",
+      "ownershipType": "sole",
+      "currency": "CHF",
+      "peakBalanceLocal": 62000,
+      "yearEndBalanceLocal": 61500
+    },
+    {
+      "id": "cpa-7",
+      "institutionName": "Revolut Ltd EUR Vault",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****3100",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 14200,
+      "yearEndBalanceLocal": 9800
+    },
+    {
+      "id": "cpa-8",
+      "institutionName": "Wise Multi-Currency GBP",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****3117",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "GBP",
+      "peakBalanceLocal": 9400,
+      "yearEndBalanceLocal": 6100
+    },
+    {
+      "id": "cpa-9",
+      "institutionName": "Wise Multi-Currency EUR",
+      "country": "Belgium",
+      "accountNumberMasked": "****3134",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 11800,
+      "yearEndBalanceLocal": 7200
+    },
+    {
+      "id": "cpa-10",
+      "institutionName": "HSBC Hong Kong Multi-Currency",
+      "country": "Hong Kong",
+      "accountNumberMasked": "****3151",
+      "accountType": "bank",
+      "ownershipType": "joint",
+      "currency": "HKD",
+      "peakBalanceLocal": 148000,
+      "yearEndBalanceLocal": 112000
+    },
+    {
+      "id": "cpa-11",
+      "institutionName": "RBC Royal Bank Canada Checking",
+      "country": "Canada",
+      "accountNumberMasked": "****3168",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "CAD",
+      "peakBalanceLocal": 19500,
+      "yearEndBalanceLocal": 14200
+    },
+    {
+      "id": "cpa-12",
+      "institutionName": "TD Direct Investing RRSP",
+      "country": "Canada",
+      "accountNumberMasked": "****3185",
+      "accountType": "pension",
+      "ownershipType": "sole",
+      "currency": "CAD",
+      "peakBalanceLocal": 42000,
+      "yearEndBalanceLocal": 40800
+    },
+    {
+      "id": "cpa-13",
+      "institutionName": "Commonwealth Bank Australia",
+      "country": "Australia",
+      "accountNumberMasked": "****3202",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "AUD",
+      "peakBalanceLocal": 16800,
+      "yearEndBalanceLocal": 12100
+    },
+    {
+      "id": "cpa-14",
+      "institutionName": "MUFG Bank Tokyo Savings",
+      "country": "Japan",
+      "accountNumberMasked": "****3219",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "JPY",
+      "peakBalanceLocal": 1850000,
+      "yearEndBalanceLocal": 1420000
+    },
+    {
+      "id": "cpa-15",
+      "institutionName": "Interactive Brokers Ireland",
+      "country": "Ireland",
+      "accountNumberMasked": "****3236",
+      "accountType": "securities",
+      "ownershipType": "joint",
+      "currency": "EUR",
+      "peakBalanceLocal": 34500,
+      "yearEndBalanceLocal": 31000
+    },
+    {
+      "id": "cpa-16",
+      "institutionName": "ING Netherlands Savings",
+      "country": "Netherlands",
+      "accountNumberMasked": "****3253",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 15200,
+      "yearEndBalanceLocal": 11400
+    },
+    {
+      "id": "cpa-17",
+      "institutionName": "Santander Spain Mortgage Escrow",
+      "country": "Spain",
+      "accountNumberMasked": "****3270",
+      "accountType": "bank",
+      "ownershipType": "joint",
+      "currency": "EUR",
+      "peakBalanceLocal": 18400,
+      "yearEndBalanceLocal": 12900
+    },
+    {
+      "id": "cpa-18",
+      "institutionName": "Credit Agricole Livret A",
+      "country": "France",
+      "accountNumberMasked": "****3287",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 22950,
+      "yearEndBalanceLocal": 22950
+    },
+    {
+      "id": "cpa-19",
+      "institutionName": "Julius Baer Advisory Custody",
+      "country": "Switzerland",
+      "accountNumberMasked": "****3304",
+      "accountType": "securities",
+      "ownershipType": "joint",
+      "currency": "CHF",
+      "peakBalanceLocal": 44000,
+      "yearEndBalanceLocal": 41200
+    },
+    {
+      "id": "cpa-20",
+      "institutionName": "OCBC Singapore Checking",
+      "country": "Singapore",
+      "accountNumberMasked": "****3321",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "SGD",
+      "peakBalanceLocal": 12400,
+      "yearEndBalanceLocal": 8800
+    },
+    {
+      "id": "cpa-21",
+      "institutionName": "Monzo UK Joint Bills",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****3338",
+      "accountType": "bank",
+      "ownershipType": "joint",
+      "currency": "GBP",
+      "peakBalanceLocal": 6200,
+      "yearEndBalanceLocal": 3800
+    },
+    {
+      "id": "cpa-22",
+      "institutionName": "Starling Bank UK Business (Signer)",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****3355",
+      "accountType": "bank",
+      "ownershipType": "signature_only",
+      "currency": "GBP",
+      "peakBalanceLocal": 24000,
+      "yearEndBalanceLocal": 18500
+    },
+    {
+      "id": "cpa-23",
+      "institutionName": "N26 Germany Personal",
+      "country": "Germany",
+      "accountNumberMasked": "****3372",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 8700,
+      "yearEndBalanceLocal": 5400
+    },
+    {
+      "id": "cpa-24",
+      "institutionName": "Degiro EU Brokerage",
+      "country": "Netherlands",
+      "accountNumberMasked": "****3389",
+      "accountType": "securities",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 19600,
+      "yearEndBalanceLocal": 17900
+    },
+    {
+      "id": "cpa-25",
+      "institutionName": "Vanguard UK SIPP",
+      "country": "United Kingdom",
+      "accountNumberMasked": "****3406",
+      "accountType": "pension",
+      "ownershipType": "sole",
+      "currency": "GBP",
+      "peakBalanceLocal": 21500,
+      "yearEndBalanceLocal": 20900
+    },
+    {
+      "id": "cpa-26",
+      "institutionName": "Kraken Europe Fiat/Crypto Hub",
+      "country": "Ireland",
+      "accountNumberMasked": "****3423",
+      "accountType": "crypto_exchange",
+      "ownershipType": "sole",
+      "currency": "EUR",
+      "peakBalanceLocal": 13500,
+      "yearEndBalanceLocal": 8900
+    }
+  ],
+  "trips": [
+    {
+      "id": "cpa-t1",
+      "label": "Q1 US Investor Roadshow",
+      "departureToUsDate": "2026-02-08",
+      "returnAbroadDate": "2026-02-15"
+    },
+    {
+      "id": "cpa-t2",
+      "label": "Summer Lake House (Michigan)",
+      "departureToUsDate": "2026-08-01",
+      "returnAbroadDate": "2026-08-14"
+    }
+  ]
+}

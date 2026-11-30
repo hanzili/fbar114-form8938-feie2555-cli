@@ -1,0 +1,72 @@
+{
+  "id": "dubai-zero-tax-nomad",
+  "label": "Dubai 0%-Tax Nomad (FEIE Wins)",
+  "badge": "0% TAX · FEIE + HOUSING",
+  "description": "UAE/Singapore accounts ($92,400 peak -> FBAR YES, 8938 NO), 344 full foreign days, $0 foreign tax where Form 2555 FEIE + Dubai Housing Exclusion saves $29,000+ vs FTC.",
+  "profile": {
+    "taxYear": 2026,
+    "taxpayerLabel": "US Founder / Nomad — Dubai, UAE (Single)",
+    "filingStatus": "single",
+    "residencyStatus": "abroad",
+    "foreignEarnedIncomeUsd": 162000,
+    "usSourceIncomeUsd": 8000,
+    "foreignPassiveIncomeUsd": 2400,
+    "foreignTaxPaidGeneralUsd": 0,
+    "foreignTaxPaidPassiveUsd": 0,
+    "priorYearFtcCarryoverGeneralUsd": 0,
+    "qualifyingChildrenCount": 0,
+    "actualHousingExpensesUsd": 46000,
+    "housingCityCode": "DUBAI",
+    "qualifiesBonaFideResidence": false,
+    "previouslyClaimedFeie": true
+  },
+  "accounts": [
+    {
+      "id": "ae-1",
+      "institutionName": "Emirates NBD Priority Banking",
+      "country": "United Arab Emirates",
+      "accountNumberMasked": "****8830",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "AED",
+      "peakBalanceLocal": 214474,
+      "yearEndBalanceLocal": 168935
+    },
+    {
+      "id": "ae-2",
+      "institutionName": "Wio Business UAE Operating (100% Owner)",
+      "country": "United Arab Emirates",
+      "accountNumberMasked": "****1924",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "AED",
+      "peakBalanceLocal": 80795,
+      "yearEndBalanceLocal": 51415
+    },
+    {
+      "id": "sg-3",
+      "institutionName": "Wise Singapore SGD Reserve",
+      "country": "Singapore",
+      "accountNumberMasked": "****4410",
+      "accountType": "bank",
+      "ownershipType": "sole",
+      "currency": "SGD",
+      "peakBalanceLocal": 16332,
+      "yearEndBalanceLocal": 12249
+    }
+  ],
+  "trips": [
+    {
+      "id": "dxb-1",
+      "label": "Miami Tech Conference",
+      "departureToUsDate": "2026-04-12",
+      "returnAbroadDate": "2026-04-21"
+    },
+    {
+      "id": "dxb-2",
+      "label": "December Holiday Visit (Austin)",
+      "departureToUsDate": "2026-12-18",
+      "returnAbroadDate": "2026-12-28"
+    }
+  ]
+}

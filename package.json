@@ -1,0 +1,43 @@
+{
+  "name": "fbar114-form8938-feie2555-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 2026 FinCEN Form 114 (FBAR >$10K peak balance, 17 Treasury FX rates, Box 14a 25+ accounts, Bittner $16,536 penalty), IRS Form 8938 (FATCA 4-tier matrix), 2026 Form 2555 ($132,900 FEIE 330-day PPT sliding-window optimizer & Housing Exclusion), and IRC §911(f) FEIE Stacking vs. Form 1116 FTC (IRC §904 basket separation & ACTC).",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs",
+    "./presets": "./src/presets.mjs",
+    "./formatters": "./src/formatters.mjs"
+  },
+  "bin": {
+    "fbar8938": "./bin/cli.mjs",
+    "fbar114-form8938-feie2555": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "fbar",
+    "fincen-114",
+    "fatca",
+    "form-8938",
+    "feie",
+    "form-2555",
+    "form-1116",
+    "expat-tax",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://fbar8938.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/fbar114-form8938-feie2555-cli.git"
+  }
+}
